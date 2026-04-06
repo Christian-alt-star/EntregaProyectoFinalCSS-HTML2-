@@ -1,0 +1,95 @@
+html, body{
+    margin: 0; 
+    height: 100%;
+    overflow-x: hidden;
+}
+body{ 
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(../imagenes/japanese-store-anime.png); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-attachment: fixed;
+    font-family: sans-serif,Verdana;
+}
+.inicio{
+    text-align: center; 
+    margin: 0 auto;
+    padding: 30px 15px;
+    box-sizing: border-box;
+}
+.inicio h1{
+    animation: cambiarColor 4s infinite;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+@keyframes cambiarColor { 
+    0%, 100%  { color: rgb(255, 255, 255); }
+    50% { color: rgb(180, 165, 165); } 
+}
+.galeria{
+    margin: 20px auto;
+    width: 250px;
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    animation: cambiarImagen 12s infinite;
+}
+@keyframes cambiarImagen { 
+    0%,100%  { background-image: url('../imagenes/solo-leveling.jpg'); }
+    33%  { background-image: url('../imagenes/genio-linaje-unico.jpg'); }
+    66%  { background-image: url('../imagenes/OVR.jpg'); }
+}
+.imagen button{
+    background-color: #e49235;
+    color: black;
+    border: none;
+    padding: 15px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 80%; 
+    max-width: 200px;
+}
+.imagen button:hover{
+    background-color: #a55902;
+    color: white;
+}
+
+@media (min-width: 768px) {
+    .inicio {
+        padding: 50px;
+    }
+    
+    .inicio h1 {
+        font-size: 2.8rem;
+    }
+
+    .galeria {
+        width: 350px;
+        height: 350px;
+    }
+
+    .imagen button {
+        font-size: 1.2rem;
+        max-width: 250px;
+    }
+}
+
+@media (min-width: 1025px) {
+    .inicio {
+        padding: 80px;
+    }
+
+    .inicio h1 {
+        font-size: 3.5rem; /* Título grande para monitores */
+    }
+
+    .galeria {
+        width: 450px;
+        height: 450px;
+    }
+}
